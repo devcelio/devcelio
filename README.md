@@ -1,11 +1,62 @@
-![alt text](./imgs/top.png)
+```text
+                                                 ⠀⠀⠀⠀⠀⢸⠓⢄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                                                 ⠀⠀⠀⠀⠀⢸⠀⠀⠑⢤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                                                 ⠀⠀⠀⠀⠀⢸⡆⠀⠀⠀⠙⢤⡷⣤⣦⣀⠤⠖⠚⡿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                                                 ⣠⡿⠢⢄⡀⠀⡇⠀⠀⠀⠀⠀⠉⠀⠀⠀⠀⠀⠸⠷⣶⠂⠀⠀⠀⣀⣀⠀⠀⠀
+   .oooooo.             oooo   o8o               ⢸⣃⠀⠀⠉⠳⣷⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠉⠉⠉⠉⠉⢉⡭⠋
+  d8P'  `Y8b            `888   `"'               ⠀⠘⣆⠀⠀⠀⠁⠀⢀⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡴⠋⠀⠀
+ 888           .ooooo.   888  oooo   .ooooo.     ⠀⠀⠘⣦⠆⠀⠀⢀⡎⢹⡀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⡀⣠⠔⠋⠀⠀⠀⠀
+ 888          d88' `88b  888  `888  d88' `88b    ⠀⠀⠀⡏⠀⠀⣆⠘⣄⠸⢧⠀⠀⠀⠀⢀⣠⠖⢻⠀⠀⠀⣿⢥⣄⣀⣀⣀⠀⠀
+ 888          888ooo888  888   888  888   888    ⠀⠀⢸⠁⠀⠀⡏⢣⣌⠙⠚⠀⠀⠠⣖⡛⠀⣠⠏⠀⠀⠀⠇⠀⠀⠀⠀⢙⣣⠄
+ `88b    ooo  888    .o  888   888  888   888    ⠀⠀⢸⡀⠀⠀⠳⡞⠈⢻⠶⠤⣄⣀⣈⣉⣉⣡⡔⠀⠀⢀⠀⠀⣀⡤⠖⠚⠀⠀
+  `Y8bood8P'  `Y8bod8P' o888o o888o `Y8bod8P'    ⠀⠀⡼⣇⠀⠀⠀⠙⠦⣞⡀⠀⢀⡏⠀⢸⣣⠞⠀⠀⠀⡼⠚⠋⠁⠀⠀⠀⠀⠀
+                                                 ⠀⢰⡇⠙⠀⠀⠀⠀⠀⠀⠉⠙⠚⠒⠚⠉⠀⠀⠀⠀⡼⠁⠀⠀⠀⠀⠀⠀⠀⠀
+                                                 ⠀⠀⢧⡀⠀⢠⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⣞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                                                 ⠀⠀⠀⠙⣶⣶⣿⠢⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                                                 ⠀⠀⠀⠀⠀⠉⠀⠀⠀⠙⢿⣳⠞⠳⡄⠀⠀⠀⢀⡞⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+                                                 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠀⠀⠹⣄⣀⡤⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 
-<p>A passionate developer from Brazil 🇧🇷</p>
+ .-----------------------------------------------------------------------------.
+ | (x) (-) (+)                     ~/about.txt                                 |
+ |-----------------------------------------------------------------------------|
+ |                                                                             |
+ | Software engineering intern and Unicamp student, from Brazil.               |
+ | I build a lot of cool stuff, a lot of weird stuff, and make                 |
+ | videos about it.                                                            |
+ |                                                                             |
+ | Weird projects, AI, tech, and trying to find the meaning of life.           |
+ | -@devcelio                                                                  |
+ |                                                                             |
+ '-----------------------------------------------------------------------------'
+```
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Clojure](https://img.shields.io/badge/Clojure-%23Clojure.svg?style=for-the-badge&logo=Clojure&logoColor=Clojure) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+<p><img src="./imgs/headings/stack.svg" alt="01 Stack" width="168" height="51"></p>
 
-# 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/devcelio) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/devcelio) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@devcelio) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/devcelio) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@devcelio) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:contato@celio.slmail.me) 
+<p>
+  <img src="./imgs/icons/lang-c.svg" alt="C" title="C" width="60" height="60"
+  ><img src="./imgs/icons/lang-clojure.svg" alt="Clojure" title="Clojure" width="60" height="60"
+  ><img src="./imgs/icons/lang-python.svg" alt="Python" title="Python" width="60" height="60"
+  ><img src="./imgs/icons/lang-swift.svg" alt="Swift" title="Swift" width="60" height="60"
+  ><img src="./imgs/icons/lang-typescript.svg" alt="TypeScript" title="TypeScript" width="60" height="60"
+  ><img src="./imgs/icons/lang-react.svg" alt="React" title="React" width="60" height="60">
+</p>
 
-![alt text](./imgs/bottom.png)
+<p><img src="./imgs/headings/social-media.svg" alt="02 Social media" width="273" height="51"></p>
+
+<p>
+  <a href="https://devcelio.page/"><img src="./imgs/icons/site.svg" alt="Website: devcelio.page" title="devcelio.page" width="60" height="60"></a
+  ><a href="https://www.instagram.com/devcelio/"><img src="./imgs/icons/instagram.svg" alt="Instagram: @devcelio" title="Instagram" width="60" height="60"></a
+  ><a href="https://www.tiktok.com/@devcelio"><img src="./imgs/icons/tiktok.svg" alt="TikTok: @devcelio" title="TikTok" width="60" height="60"></a
+  ><a href="https://www.youtube.com/@devcelio"><img src="./imgs/icons/youtube.svg" alt="YouTube: @devcelio" title="YouTube" width="60" height="60"></a
+  ><a href="https://x.com/devcelio"><img src="./imgs/icons/x.svg" alt="X: @devcelio" title="X" width="60" height="60"></a
+  ><a href="https://www.linkedin.com/in/devcelio/"><img src="./imgs/icons/linkedin.svg" alt="LinkedIn: devcelio" title="LinkedIn" width="60" height="60"></a
+  ><a href="mailto:contato@devcelio.me"><img src="./imgs/icons/email.svg" alt="Send me an email" title="Email" width="60" height="60"></a>
+</p>
+
+```text
+ celio@devcelio ~ % exit
+ logout
+ Saving session...completed.
+
+ [Process completed]▌
+```
