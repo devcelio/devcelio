@@ -1,5 +1,5 @@
 # /// script
-# requires-python = ">=3.11"
+# requires-python = ">=3.12"
 # dependencies = ["playwright>=1.47", "pillow>=10"]
 # ///
 """Draws every image of the profile README in the Haze language.
