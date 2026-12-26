@@ -10,7 +10,7 @@ The fonts stay out of this repository (the General Sans license does not allow r
 --year reads the contribution calendar of the year in year.json again before drawing.
 Needs Google Chrome.
 """
-import base64, datetime, io, json, os, re, sys, urllib.request
+import base64, datetime, hashlib, io, json, os, re, sys, urllib.request
 from pathlib import Path
 
 from PIL import Image
@@ -252,6 +252,20 @@ def jobs():
             yield f"links/{slug}-{theme}", BLUE[theme], pill(BLUE[theme], name, i == 0), True
 
 
+def publish(name: str, data: bytes) -> None:
+    """Put a hash of the content in the file name and point the README at it: GitHub caches images by address."""
+    path = f"{name}.{hashlib.sha256(data).hexdigest()[:8]}.png"
+    readme = ROOT / "README.md"
+    text, found = re.subn(rf"\./imgs/{re.escape(name)}(\.[0-9a-f]{{8}})?\.png", f"./imgs/{path}", readme.read_text())
+    if not found:
+        sys.exit(f"README.md does not use {name}")
+    for old in (OUT / name).parent.glob(f"{Path(name).name}.*png"):
+        old.unlink()
+    (OUT / path).parent.mkdir(parents=True, exist_ok=True)
+    (OUT / path).write_bytes(data)
+    readme.write_text(text)
+
+
 def main() -> None:
     if "--year" in sys.argv:
         refresh_year()
@@ -267,10 +281,10 @@ def main() -> None:
             root = ";".join(f"--{k}:{v}" for k, v in c.items() if k != "haze")
             page.set_content(f"<style>{css}:root{{{root}}}</style>{html}")
             page.evaluate("document.fonts.ready")
-            out = OUT / f"{name}.png"
-            out.parent.mkdir(parents=True, exist_ok=True)
             shot = page.locator("#shot").screenshot(omit_background=True)
-            Image.open(io.BytesIO(shot)).save(out, optimize=True)
+            buf = io.BytesIO()
+            Image.open(io.BytesIO(shot)).save(buf, "PNG", optimize=True)
+            publish(name, buf.getvalue())
         browser.close()
 
 
