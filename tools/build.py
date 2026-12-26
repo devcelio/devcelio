@@ -192,9 +192,6 @@ def nimbo(c, small):
 REPOS = {
     "resume-template": ("Resume Template", "Agent skills that write, tailor and compile clean LaTeX resumes.", "1.8k+ stars"),
     "supermnist-c": ("superMNIST-c", "A neural network written from scratch in C that reads handwritten digits.", "C"),
-    "raspberry-phone": ("Raspberry Phone", "A phone you talk to and an AI answers, on a Raspberry Pi.", "Python"),
-    "clean-android-tv": ("Clean Android TV", "Scripts that remove the bloat from an Android TV and give its memory back.", "Shell"),
-    "object-detection": ("Object Detection", "An iPhone app that names what the camera sees, in real time.", "Swift, Core ML"),
 }
 
 
