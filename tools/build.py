@@ -132,14 +132,11 @@ h2{font:500 30px/35px "General Sans";letter-spacing:-.02em}
 
 
 def hero(c, small):
-    year = json.loads(YEAR.read_text())
-    w, h = (390, 540) if small else (846, 440)
+    w, h = (390, 500) if small else (846, 440)
     back = haze(c["haze"], w, h, year_tide(8, 72) if small else year_tide(10, 92))
     cols, rows = -(-w // CELL) * CELL, -(-h // CELL) * CELL
     size = 270 if small else 360
     text = "left:28px;right:28px;top:32px" if small else "left:48px;top:48px;width:450px"
-    look = f"margin-top:12px;color:{c['soft']}" if small else f"position:absolute;left:24px;bottom:24px;background:{c['card']};border:1px solid {c['line']};border-radius:18px;padding:8px 14px;color:{c['soft']}"
-    note = f'<p class="mono" style="{look}">The haze is my {year["year"]} on GitHub{'' if small else ', week by week'}</p>'
     title = "44px/48px" if small else "72px/76px"
     return f"""<div id="shot" class="panel" style="width:{w}px;height:{h}px">
       <img class="px fill" src="{back}" style="width:{cols}px;height:{rows}px">
@@ -147,7 +144,7 @@ def hero(c, small):
       <div style="position:absolute;{text}">
         <h1 style="font-size:{title.split('/')[0]};line-height:{title.split('/')[1]}">Celio Junior</h1>
         <p class="soft" style="margin-top:16px;font-size:{17 if small else 20}px;line-height:{26 if small else 30}px">Software engineering intern at Nubank, student at UNICAMP. I build a lot of cool stuff, a lot of weird stuff, and make videos about it.</p>
-      {'' if small else '</div>'}{note}{'</div>' if small else ''}
+      </div>
     </div>"""
 
 
@@ -195,13 +192,21 @@ REPOS = {
 }
 
 
-def row(c, small, name, text, meta):
+def row(c, small, first, last, name, text, meta):
+    """One linked slice of the open source card: the slices stack with no gap, so together they read as one box."""
+    pad = 24 if small else 32
+    edge = f"1px solid {c['line']}"
+    outer = f"width:{390 if small else 846}px;background:{c['card']};border:{edge};padding:{4 if first else 0}px {pad}px {4 if last else 0}px;"
+    outer += "border-radius:" + ("26px 26px " if first else "0 0 ") + ("26px 26px;" if last else "0 0;")
+    outer += ("" if first else "border-top:0;") + ("" if last else "border-bottom:0;")
+    line = "" if last else f"border-bottom:{edge};"
+    arrow = f'<span style="color:{c["accent"]};display:flex">{ARROW}</span>'
     if small:
-        return f"""<div id="shot" style="width:390px;padding:18px 4px;border-bottom:1px solid {c['line']}">
-          <div style="display:flex;justify-content:space-between;align-items:center"><p style="font-weight:500;font-size:18px">{name}</p><span style="color:{c['accent']};display:flex">{ARROW}</span></div>
-          <p class="soft" style="font-size:16px;line-height:24px;margin-top:4px">{text}</p><p class="mono" style="margin-top:8px">{meta}</p></div>"""
-    return f"""<div id="shot" style="width:846px;padding:20px 4px;border-bottom:1px solid {c['line']};display:grid;grid-template-columns:184px 1fr 124px 16px;gap:16px;align-items:center">
-      <p style="font-weight:500">{name}</p><p class="soft" style="font-size:16px;line-height:24px">{text}</p><p class="mono" style="text-align:right">{meta}</p><span style="color:{c['accent']};display:flex">{ARROW}</span></div>"""
+        return f"""<div id="shot" style="{outer}"><div style="padding:20px 0;{line}">
+          <div style="display:flex;justify-content:space-between;align-items:center"><p style="font-weight:500;font-size:18px">{name}</p>{arrow}</div>
+          <p class="soft" style="font-size:16px;line-height:24px;margin-top:4px">{text}</p><p class="mono" style="margin-top:8px">{meta}</p></div></div>"""
+    return f"""<div id="shot" style="{outer}"><div style="padding:20px 0;{line}display:grid;grid-template-columns:152px 1fr 94px 16px;gap:16px;align-items:center">
+      <p style="font-weight:500;white-space:nowrap">{name}</p><p class="soft" style="font-size:16px;line-height:24px">{text}</p><p class="mono" style="text-align:right">{meta}</p>{arrow}</div></div>"""
 
 
 PATH = [
@@ -239,8 +244,8 @@ def jobs():
             yield f"hero{tag}", blue, hero(blue, small), small
             yield f"posta-mais{tag}", red, posta(red, small), small
             yield f"path{tag}", blue, path(blue, small), small
-            for slug, data in REPOS.items():
-                yield f"repos/{slug}{tag}", blue, row(blue, small, *data), small
+            for i, (slug, data) in enumerate(REPOS.items()):
+                yield f"repos/{slug}{tag}", blue, row(blue, small, i == 0, i == len(REPOS) - 1, *data), small
             if theme == "dark":
                 yield f"nimbo{'-small' if small else ''}", NIGHT, nimbo(NIGHT, small), small
         for i, (slug, name) in enumerate(LINKS.items()):
