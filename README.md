@@ -1,62 +1,25 @@
-```text
-                                                 ⠀⠀⠀⠀⠀⢸⠓⢄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-                                                 ⠀⠀⠀⠀⠀⢸⠀⠀⠑⢤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-                                                 ⠀⠀⠀⠀⠀⢸⡆⠀⠀⠀⠙⢤⡷⣤⣦⣀⠤⠖⠚⡿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀
-                                                 ⣠⡿⠢⢄⡀⠀⡇⠀⠀⠀⠀⠀⠉⠀⠀⠀⠀⠀⠸⠷⣶⠂⠀⠀⠀⣀⣀⠀⠀⠀
-   .oooooo.             oooo   o8o               ⢸⣃⠀⠀⠉⠳⣷⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠉⠉⠉⠉⠉⠉⠉⢉⡭⠋
-  d8P'  `Y8b            `888   `"'               ⠀⠘⣆⠀⠀⠀⠁⠀⢀⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡴⠋⠀⠀
- 888           .ooooo.   888  oooo   .ooooo.     ⠀⠀⠘⣦⠆⠀⠀⢀⡎⢹⡀⠀⠀⠀⠀⠀⠀⠀⠀⡀⠀⠀⡀⣠⠔⠋⠀⠀⠀⠀
- 888          d88' `88b  888  `888  d88' `88b    ⠀⠀⠀⡏⠀⠀⣆⠘⣄⠸⢧⠀⠀⠀⠀⢀⣠⠖⢻⠀⠀⠀⣿⢥⣄⣀⣀⣀⠀⠀
- 888          888ooo888  888   888  888   888    ⠀⠀⢸⠁⠀⠀⡏⢣⣌⠙⠚⠀⠀⠠⣖⡛⠀⣠⠏⠀⠀⠀⠇⠀⠀⠀⠀⢙⣣⠄
- `88b    ooo  888    .o  888   888  888   888    ⠀⠀⢸⡀⠀⠀⠳⡞⠈⢻⠶⠤⣄⣀⣈⣉⣉⣡⡔⠀⠀⢀⠀⠀⣀⡤⠖⠚⠀⠀
-  `Y8bood8P'  `Y8bod8P' o888o o888o `Y8bod8P'    ⠀⠀⡼⣇⠀⠀⠀⠙⠦⣞⡀⠀⢀⡏⠀⢸⣣⠞⠀⠀⠀⡼⠚⠋⠁⠀⠀⠀⠀⠀
-                                                 ⠀⢰⡇⠙⠀⠀⠀⠀⠀⠀⠉⠙⠚⠒⠚⠉⠀⠀⠀⠀⡼⠁⠀⠀⠀⠀⠀⠀⠀⠀
-                                                 ⠀⠀⢧⡀⠀⢠⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⣞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀
-                                                 ⠀⠀⠀⠙⣶⣶⣿⠢⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-                                                 ⠀⠀⠀⠀⠀⠉⠀⠀⠀⠙⢿⣳⠞⠳⡄⠀⠀⠀⢀⡞⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-                                                 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠀⠀⠹⣄⣀⡤⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-
- .-----------------------------------------------------------------------------.
- | (x) (-) (+)                     ~/about.txt                                 |
- |-----------------------------------------------------------------------------|
- |                                                                             |
- | Software engineering intern and Unicamp student, from Brazil.               |
- | I build a lot of cool stuff, a lot of weird stuff, and make                 |
- | videos about it.                                                            |
- |                                                                             |
- | Weird projects, AI, tech, and trying to find the meaning of life.           |
- | -@devcelio                                                                  |
- |                                                                             |
- '-----------------------------------------------------------------------------'
-```
-
-<p><img src="./imgs/headings/stack.svg" alt="01 Stack" width="168" height="51"></p>
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./imgs/hero-small-dark.png"><source media="(max-width: 600px)" srcset="./imgs/hero-small-light.png"><source media="(prefers-color-scheme: dark)" srcset="./imgs/hero-dark.png"><img src="./imgs/hero-light.png" width="100%" align="top" alt="Celio Junior. Software engineering intern at Nubank, student at UNICAMP. I build a lot of cool stuff, a lot of weird stuff, and make videos about it. Behind the text, a dithered blue haze whose height follows my GitHub contributions in 2026, week by week, with my pixel portrait on the right."></picture></p>
 
 <p>
-  <img src="./imgs/icons/lang-c.svg" alt="C" title="C" width="60" height="60"
-  ><img src="./imgs/icons/lang-clojure.svg" alt="Clojure" title="Clojure" width="60" height="60"
-  ><img src="./imgs/icons/lang-python.svg" alt="Python" title="Python" width="60" height="60"
-  ><img src="./imgs/icons/lang-swift.svg" alt="Swift" title="Swift" width="60" height="60"
-  ><img src="./imgs/icons/lang-typescript.svg" alt="TypeScript" title="TypeScript" width="60" height="60"
-  ><img src="./imgs/icons/lang-react.svg" alt="React" title="React" width="60" height="60">
+  <a href="https://devcelio.net/"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/links/site-dark.png"><img src="./imgs/links/site-light.png" height="44" alt="Website: devcelio.net"></picture></a>
+  <a href="https://www.linkedin.com/in/devcelio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/links/linkedin-dark.png"><img src="./imgs/links/linkedin-light.png" height="44" alt="LinkedIn"></picture></a>
+  <a href="https://www.instagram.com/devcelio/"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/links/instagram-dark.png"><img src="./imgs/links/instagram-light.png" height="44" alt="Instagram"></picture></a>
+  <a href="https://www.youtube.com/@devcelio"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/links/youtube-dark.png"><img src="./imgs/links/youtube-light.png" height="44" alt="YouTube"></picture></a>
+  <a href="https://www.tiktok.com/@devcelio"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/links/tiktok-dark.png"><img src="./imgs/links/tiktok-light.png" height="44" alt="TikTok"></picture></a>
+  <a href="https://x.com/devcelio"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/links/x-dark.png"><img src="./imgs/links/x-light.png" height="44" alt="X"></picture></a>
+  <a href="mailto:contato@devcelio.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/links/email-dark.png"><img src="./imgs/links/email-light.png" height="44" alt="Email"></picture></a>
 </p>
 
-<p><img src="./imgs/headings/social-media.svg" alt="02 Social media" width="273" height="51"></p>
+### What I'm building
 
-<p>
-  <a href="https://devcelio.page/"><img src="./imgs/icons/site.svg" alt="Website: devcelio.page" title="devcelio.page" width="60" height="60"></a
-  ><a href="https://www.instagram.com/devcelio/"><img src="./imgs/icons/instagram.svg" alt="Instagram: @devcelio" title="Instagram" width="60" height="60"></a
-  ><a href="https://www.tiktok.com/@devcelio"><img src="./imgs/icons/tiktok.svg" alt="TikTok: @devcelio" title="TikTok" width="60" height="60"></a
-  ><a href="https://www.youtube.com/@devcelio"><img src="./imgs/icons/youtube.svg" alt="YouTube: @devcelio" title="YouTube" width="60" height="60"></a
-  ><a href="https://x.com/devcelio"><img src="./imgs/icons/x.svg" alt="X: @devcelio" title="X" width="60" height="60"></a
-  ><a href="https://www.linkedin.com/in/devcelio/"><img src="./imgs/icons/linkedin.svg" alt="LinkedIn: devcelio" title="LinkedIn" width="60" height="60"></a
-  ><a href="mailto:contato@devcelio.me"><img src="./imgs/icons/email.svg" alt="Send me an email" title="Email" width="60" height="60"></a>
-</p>
+<p><a href="https://postamais.app/"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./imgs/posta-mais-small-dark.png"><source media="(max-width: 600px)" srcset="./imgs/posta-mais-small-light.png"><source media="(prefers-color-scheme: dark)" srcset="./imgs/posta-mais-dark.png"><img src="./imgs/posta-mais-light.png" width="100%" align="top" alt="Posta Mais: takes one short video and writes the caption for each network. You review, it publishes. iPhone app, in development. postamais.app"></picture></a></p>
 
-```text
- celio@devcelio ~ % exit
- logout
- Saving session...completed.
+<p><a href="https://nimbo.bot/"><picture><source media="(max-width: 600px)" srcset="./imgs/nimbo-small.png"><img src="./imgs/nimbo.png" width="100%" align="top" alt="Nimbo: a tiny AI pet that runs on an ESP32 and lives on your keychain. You ask out loud, it answers. Hardware and firmware, going open source. nimbo.bot"></picture></a></p>
 
- [Process completed]▌
-```
+### Open source
+
+<p><a href="https://github.com/devcelio/resume-template"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./imgs/repos/resume-template-small-dark.png"><source media="(max-width: 600px)" srcset="./imgs/repos/resume-template-small-light.png"><source media="(prefers-color-scheme: dark)" srcset="./imgs/repos/resume-template-dark.png"><img src="./imgs/repos/resume-template-light.png" width="100%" align="top" alt="Resume Template: agent skills that write, tailor and compile clean LaTeX resumes. More than 1,800 stars."></picture></a><a href="https://github.com/devcelio/superMNIST-c"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./imgs/repos/supermnist-c-small-dark.png"><source media="(max-width: 600px)" srcset="./imgs/repos/supermnist-c-small-light.png"><source media="(prefers-color-scheme: dark)" srcset="./imgs/repos/supermnist-c-dark.png"><img src="./imgs/repos/supermnist-c-light.png" width="100%" align="top" alt="superMNIST-c: a neural network written from scratch in C that reads handwritten digits."></picture></a><a href="https://github.com/devcelio/raspberry-phone"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./imgs/repos/raspberry-phone-small-dark.png"><source media="(max-width: 600px)" srcset="./imgs/repos/raspberry-phone-small-light.png"><source media="(prefers-color-scheme: dark)" srcset="./imgs/repos/raspberry-phone-dark.png"><img src="./imgs/repos/raspberry-phone-light.png" width="100%" align="top" alt="Raspberry Phone: a phone you talk to and an AI answers, on a Raspberry Pi. Python."></picture></a><a href="https://github.com/devcelio/clean-android-tv"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./imgs/repos/clean-android-tv-small-dark.png"><source media="(max-width: 600px)" srcset="./imgs/repos/clean-android-tv-small-light.png"><source media="(prefers-color-scheme: dark)" srcset="./imgs/repos/clean-android-tv-dark.png"><img src="./imgs/repos/clean-android-tv-light.png" width="100%" align="top" alt="Clean Android TV: scripts that remove the bloat from an Android TV and give its memory back. Shell."></picture></a><a href="https://github.com/devcelio/object-detection"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./imgs/repos/object-detection-small-dark.png"><source media="(max-width: 600px)" srcset="./imgs/repos/object-detection-small-light.png"><source media="(prefers-color-scheme: dark)" srcset="./imgs/repos/object-detection-dark.png"><img src="./imgs/repos/object-detection-light.png" width="100%" align="top" alt="Object Detection: an iPhone app that names what the camera sees, in real time. Swift and Core ML."></picture></a></p>
+
+### Where I've been
+
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./imgs/path-small-dark.png"><source media="(max-width: 600px)" srcset="./imgs/path-small-light.png"><source media="(prefers-color-scheme: dark)" srcset="./imgs/path-dark.png"><img src="./imgs/path-light.png" width="100%" align="top" alt="Nubank, 2026 to now: software engineering intern, full stack on GenAI systems in Clojure and TypeScript, live in five countries. ioasys, 2025: software engineering intern, core developer of Inhotim's native iPhone app, in Swift. ROBOCAMP: co-founder and president of UNICAMP's robotics club, with a seven-week bootcamp for 60 students. UNICAMP, 2023 to 2027: Information Systems, research on a neural network running on an FPGA, and teaching assistant for C and operating systems."></picture></p>
